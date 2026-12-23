@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#141312" />
+  <title>Roll-on Hop Hare “La Luna” — Benessere Zen (Anteprima PDP)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital@0;1&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    /* Benessere Zen — Token esatti da design-system/bz-tokens.css */
+    :root {
+      --bz-bg: #141312;
+      --bz-bg-2: #1b1917;
+      --bz-surface: #201e1b;
+      --bz-surface-2: #29261f;
+      --bz-gold: #c9a96e;
+      --bz-gold-hover: #e3cb95;
+      --bz-on-gold: #17140f;
+      --bz-text: #eee7db;
+      --bz-text-2: #cdc4b4;
+      --bz-text-3: #958d7f;
+      --bz-status-open: #7bae7c;
+      --bz-line: rgba(238, 231, 219, 0.11);
+      --bz-line-2: rgba(238, 231, 219, 0.24);
+      --bz-veil-badge: rgba(20, 19, 18, 0.80);
+      --bz-font-serif: 'Baskervville', Georgia, serif;
+      --bz-font-sans: 'Figtree', Arial, sans-serif;
+      --bz-sp-4: 4px;
+      --bz-sp-8: 8px;
+      --bz-sp-12: 12px;
+      --bz-sp-16: 16px;
+      --bz-sp-20: 20px;
+      --bz-sp-24: 24px;
+      --bz-sp-32: 32px;
+      --bz-margin: 20px;
+      --bz-control-h: 44px;
+      --bz-r-img: 10px;
+      --bz-r-card: 18px;
+      --bz-r-pill: 999px;
+      --bz-dur-press: 100ms;
+      --bz-dur-hover: 150ms;
+      --bz-dur-ui: 250ms;
+      --bz-ease-standard: cubic-bezier(.2, 0, 0, 1);
+      --bz-ease-enter: cubic-bezier(.2, .7, .1, 1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      :root {
+        --bz-dur-press: 0ms;
+        --bz-dur-hover: 0ms;
+        --bz-dur-ui: 150ms;
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bz-bg);
+      color: var(--bz-text);
+      font-family: var(--bz-font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      padding: 0;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+    }
+    button:focus-visible, summary:focus-visible, a:focus-visible {
+      outline: 2px solid var(--bz-gold);
+      outline-offset: 3px;
+    }
+
+    .page-shell {
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      background: var(--bz-bg);
+      padding-bottom: calc(40px + env(safe-area-inset-bottom));
+    }
+
+    /* Announcement bar */
+    .ann-bar {
+      background: var(--bz-gold);
+      color: var(--bz-on-gold);
+      text-align: center;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      padding: 8px 16px;
+      line-height: 1.3;
+    }
+    .ann-bar strong { font-weight: 600; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(20, 19, 18, 0.94);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--bz-line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px var(--bz-margin);
+      min-height: 60px;
+    }
+    .brand-wordmark {
+      font-family: var(--bz-font-serif);
+      font-size: 22px;
+      line-height: 1;
+      color: var(--bz-text);
+      text-decoration: none;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .brand-wordmark em {
+      color: var(--bz-gold);
+      font-style: italic;
+    }
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+    .icon-btn {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--bz-text);
+      border-radius: 50%;
+      transition: transform var(--bz-dur-press) var(--bz-ease-standard), color var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .icon-btn:active { transform: scale(0.95); }
+    .icon-btn svg {
+      width: 22px;
+      height: 22px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .cart-badge {
+      position: absolute;
+      top: 6px;
+      right: 5px;
+      min-width: 18px;
+      height: 18px;
+      padding: 0 5px;
+      border-radius: var(--bz-r-pill);
+      background: var(--bz-gold);
+      color: var(--bz-on-gold);
+      font-size: 11px;
+      font-weight: 600;
+      line-height: 18px;
+      text-align: center;
+      display: none;
+    }
+    .cart-badge.is-visible { display: inline-block; }
+
+    /* Main container */
+    main {
+      padding: 0 var(--bz-margin);
+    }
+
+    /* Breadcrumb */
+    .crumbs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 0 12px;
+      font-size: 12px;
+      color: var(--bz-text-3);
+      line-height: 1.4;
+    }
+    .crumbs a {
+      color: var(--bz-text-3);
+      text-decoration: none;
+    }
+    .crumbs span[aria-current="page"] {
+      color: var(--bz-text-2);
+    }
+
+    /* Gallery */
+    .gallery-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      border-radius: var(--bz-r-card);
+      overflow: hidden;
+      background: var(--bz-surface);
+      touch-action: pan-y;
+    }
+    .gallery-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .gallery-counter {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      padding: 4px 10px;
+      border-radius: var(--bz-r-pill);
+      background: var(--bz-veil-badge);
+      color: var(--bz-text);
+      font-size: 12px;
+      line-height: 1.2;
+      font-variant-numeric: tabular-nums;
+    }
+    .gallery-thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .thumb-btn {
+      aspect-ratio: 1 / 1;
+      border-radius: var(--bz-r-img);
+      overflow: hidden;
+      border: 1.5px solid transparent;
+      background: var(--bz-surface);
+      transition: transform var(--bz-dur-press) var(--bz-ease-standard), border-color var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .thumb-btn:active { transform: scale(0.97); }
+    .thumb-btn.is-active { border-color: var(--bz-gold); }
+    .thumb-btn img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Product Header */
+    .pdp-head {
+      margin-top: 20px;
+    }
+    .pdp-title {
+      font-family: var(--bz-font-serif);
+      font-weight: 400;
+      font-size: 30px;
+      line-height: 1.12;
+      letter-spacing: -0.005em;
+      margin: 0;
+      color: var(--bz-text);
+    }
+    .pdp-subtitle {
+      font-family: var(--bz-font-serif);
+      font-style: italic;
+      font-size: 19px;
+      line-height: 1.3;
+      color: var(--bz-gold);
+      margin: 4px 0 0;
+    }
+    .pdp-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .pdp-price {
+      font-family: var(--bz-font-serif);
+      font-size: 26px;
+      line-height: 1.15;
+      color: var(--bz-text);
+      font-variant-numeric: tabular-nums;
+    }
+    .pdp-tax {
+      font-size: 12px;
+      color: var(--bz-text-3);
+    }
+
+    /* 3 Scannable Facts ABOVE CTA */
+    .pdp-facts {
+      list-style: none;
+      margin: 16px 0 20px;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .pdp-facts li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: var(--bz-text-2);
+    }
+    .pdp-facts svg {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      flex-shrink: 0;
+      stroke: var(--bz-gold);
+      fill: none;
+      stroke-width: 1.6;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* Buy Row: Quantity + Primary Gold CTA */
+    .buy-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .qty-control {
+      display: inline-flex;
+      align-items: center;
+      height: 48px;
+      border-radius: var(--bz-r-pill);
+      border: 1px solid var(--bz-line-2);
+      background: transparent;
+      flex-shrink: 0;
+    }
+    .qty-btn {
+      width: 40px;
+      height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      color: var(--bz-text);
+      transition: transform var(--bz-dur-press) var(--bz-ease-standard), color var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .qty-btn:active { transform: scale(0.92); }
+    .qty-val {
+      min-width: 24px;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--bz-text);
+    }
+    .cta-primary {
+      flex: 1;
+      min-width: 0;
+      height: 48px;
+      padding: 0 18px;
+      border-radius: var(--bz-r-pill);
+      background: var(--bz-gold);
+      color: var(--bz-on-gold);
+      font-size: 15px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: transform var(--bz-dur-press) var(--bz-ease-standard), background-color var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .cta-primary:hover { background: var(--bz-gold-hover); }
+    .cta-primary:active { transform: scale(0.97); }
+    .cta-primary svg {
+      width: 18px;
+      height: 18px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      flex-shrink: 0;
+    }
+
+    /* Stock line */
+    .stock-line {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 12px 0 0;
+      font-size: 13px;
+      color: var(--bz-text-2);
+    }
+    .stock-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--bz-gold);
+      flex-shrink: 0;
+    }
+
+    /* Free Shipping Bar (45 €) directly under CTA — replaces removed trust badges */
+    .ship-meter {
+      margin: 16px 0 24px;
+      padding: 14px 0 16px;
+      border-top: 1px solid var(--bz-line);
+      border-bottom: 1px solid var(--bz-line);
+    }
+    .ship-meter__row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: var(--bz-text-2);
+    }
+    .ship-meter__row svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      stroke: var(--bz-gold);
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .ship-meter.is-unlocked .ship-meter__row svg {
+      stroke: var(--bz-status-open);
+    }
+    .ship-meter__row strong {
+      color: var(--bz-text);
+      font-weight: 600;
+    }
+    .ship-meter__track {
+      margin-top: 10px;
+      height: 4px;
+      border-radius: var(--bz-r-pill);
+      background: rgba(238, 231, 219, 0.12);
+      overflow: hidden;
+    }
+    .ship-meter__fill {
+      height: 100%;
+      width: 100%;
+      background: var(--bz-gold);
+      border-radius: var(--bz-r-pill);
+      transform-origin: left center;
+      transform: scaleX(0.44);
+      transition: transform var(--bz-dur-ui) var(--bz-ease-standard), background-color var(--bz-dur-ui) var(--bz-ease-standard);
+    }
+    .ship-meter.is-unlocked .ship-meter__fill {
+      background: var(--bz-status-open);
+    }
+
+    /* Accordions (Progressive Disclosure — height NOT animated per libreria-ui-ux) */
+    .pdp-accordions {
+      border-top: 1px solid var(--bz-line);
+    }
+    .acc-item {
+      border-bottom: 1px solid var(--bz-line);
+    }
+    .acc-item summary {
+      list-style: none;
+      padding: 16px 0;
+      min-height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+    }
+    .acc-item summary::-webkit-details-marker { display: none; }
+    .acc-head {
+      min-width: 0;
+    }
+    .acc-title {
+      display: block;
+      font-family: var(--bz-font-serif);
+      font-size: 20px;
+      line-height: 1.25;
+      color: var(--bz-text);
+    }
+    .acc-preview {
+      display: block;
+      margin-top: 3px;
+      font-size: 13px;
+      line-height: 1.4;
+      color: var(--bz-text-3);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .acc-item[open] .acc-preview { display: none; }
+    .acc-chev {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      stroke: var(--bz-text-2);
+      fill: none;
+      stroke-width: 1.5;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transition: transform var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .acc-item[open] .acc-chev { transform: rotate(180deg); }
+    .acc-body {
+      padding: 0 0 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--bz-text-2);
+    }
+    .acc-body p { margin: 0 0 12px; }
+    .acc-body p:last-child { margin-bottom: 0; }
+    .spec-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .spec-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--bz-line);
+    }
+    .spec-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .spec-k { color: var(--bz-text-3); flex-shrink: 0; }
+    .spec-v { color: var(--bz-text); text-align: right; }
+
+    /* Calm Ritual Pair (real complementary product) */
+    .ritual-pair {
+      margin-top: 28px;
+      padding: 16px;
+      background: var(--bz-surface);
+      border: 1px solid var(--bz-line);
+      border-radius: var(--bz-r-card);
+    }
+    .ritual-pair__title {
+      font-family: var(--bz-font-serif);
+      font-weight: 400;
+      font-size: 19px;
+      line-height: 1.25;
+      color: var(--bz-text);
+      margin: 0 0 14px;
+    }
+    .ritual-pair__row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .ritual-pair__img {
+      width: 60px;
+      height: 60px;
+      border-radius: var(--bz-r-img);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--bz-surface-2);
+    }
+    .ritual-pair__info {
+      flex: 1;
+      min-width: 0;
+    }
+    .ritual-pair__name {
+      font-size: 14px;
+      line-height: 1.35;
+      color: var(--bz-text);
+      margin: 0 0 4px;
+    }
+    .ritual-pair__price {
+      font-family: var(--bz-font-serif);
+      font-size: 17px;
+      line-height: 1.2;
+      color: var(--bz-text-2);
+      margin: 0;
+    }
+    .btn-plus {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--bz-line-2);
+      color: var(--bz-gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform var(--bz-dur-press) var(--bz-ease-standard), border-color var(--bz-dur-hover) var(--bz-ease-standard), background-color var(--bz-dur-hover) var(--bz-ease-standard);
+    }
+    .btn-plus:active { transform: scale(0.95); }
+    .btn-plus:hover { border-color: var(--bz-gold); background: rgba(201, 169, 110, 0.08); }
+    .btn-plus svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.7;
+      stroke-linecap: round;
+    }
+
+    /* Legal/tradition note */
+    .tradition-note {
+      margin: 24px 0 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--bz-text-3);
+    }
+
+    /* Cart Drawer */
+    .drawer-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(10, 9, 8, 0.68);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--bz-dur-ui) var(--bz-ease-standard);
+    }
+    .drawer-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .cart-drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 70;
+      width: min(100vw, 430px);
+      background: var(--bz-bg);
+      border-left: 1px solid var(--bz-line);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform var(--bz-dur-ui) var(--bz-ease-enter);
+    }
+    .cart-drawer.is-open { transform: translateX(0); }
+    .drawer-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px var(--bz-margin);
+      border-bottom: 1px solid var(--bz-line);
+    }
+    .drawer-title {
+      font-family: var(--bz-font-serif);
+      font-weight: 400;
+      font-size: 26px;
+      line-height: 1.1;
+      margin: 0;
+    }
+    .drawer-title em {
+      color: var(--bz-gold);
+      font-style: italic;
+    }
+    .drawer-close {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid var(--bz-line-2);
+      color: var(--bz-text);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .drawer-close:active { transform: scale(0.95); }
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px var(--bz-margin) 24px;
+    }
+    .drawer-ship {
+      padding: 12px 14px;
+      background: var(--bz-surface);
+      border-radius: 14px;
+      margin-bottom: 20px;
+    }
+    .drawer-ship .ship-meter__row { font-size: 13px; }
+    .cart-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .cart-item {
+      display: flex;
+      gap: 12px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--bz-line);
+    }
+    .cart-item__img {
+      width: 68px;
+      height: 68px;
+      border-radius: var(--bz-r-img);
+      object-fit: cover;
+      flex-shrink: 0;
+      background: var(--bz-surface);
+    }
+    .cart-item__info {
+      flex: 1;
+      min-width: 0;
+    }
+    .cart-item__name {
+      font-size: 15px;
+      line-height: 1.3;
+      color: var(--bz-text);
+      margin: 0 0 4px;
+    }
+    .cart-item__price {
+      font-family: var(--bz-font-serif);
+      font-size: 16px;
+      color: var(--bz-text-2);
+      margin: 0 0 10px;
+    }
+    .cart-item__controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .cart-qty {
+      display: inline-flex;
+      align-items: center;
+      height: 36px;
+      border-radius: var(--bz-r-pill);
+      border: 1px solid var(--bz-line-2);
+    }
+    .cart-qty button {
+      width: 34px;
+      height: 36px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+    .cart-qty span {
+      min-width: 22px;
+      text-align: center;
+      font-size: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    .cart-remove {
+      font-size: 13px;
+      color: var(--bz-text-3);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      min-height: 36px;
+      padding: 0 4px;
+    }
+    .drawer-upsell {
+      margin-top: 20px;
+    }
+    .drawer-upsell__head {
+      font-family: var(--bz-font-serif);
+      font-weight: 400;
+      font-size: 18px;
+      margin: 0 0 12px;
+      color: var(--bz-text);
+    }
+    .drawer-foot {
+      padding: 16px var(--bz-margin) calc(16px + env(safe-area-inset-bottom));
+      border-top: 1px solid var(--bz-line);
+      background: var(--bz-bg-2);
+    }
+    .drawer-total {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .drawer-total span:first-child {
+      font-size: 15px;
+      color: var(--bz-text-2);
+    }
+    .drawer-total strong {
+      font-family: var(--bz-font-serif);
+      font-weight: 400;
+      font-size: 24px;
+      color: var(--bz-text);
+      font-variant-numeric: tabular-nums;
+    }
+    .drawer-checkout {
+      width: 100%;
+      height: 50px;
+      border-radius: var(--bz-r-pill);
+      background: var(--bz-gold);
+      color: var(--bz-on-gold);
+      font-size: 15px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .drawer-checkout:active { transform: scale(0.98); }
+    .drawer-note {
+      margin: 10px 0 0;
+      text-align: center;
+      font-size: 12px;
+      color: var(--bz-text-3);
+    }
+    .cart-empty {
+      padding: 32px 0;
+      text-align: center;
+      color: var(--bz-text-3);
+      font-size: 15px;
+    }
+
+    /* Compact width adjustments for 320px */
+    @media (max-width: 359px) {
+      :root { --bz-margin: 16px; }
+      .pdp-title { font-size: 26px; }
+      .qty-btn { width: 34px; }
+      .cta-primary { font-size: 14px; padding: 0 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ann-bar">Spedizione gratuita da <strong>45 €</strong></div>
+
+    <header class="site-header">
+      <a href="#top" class="brand-wordmark" aria-label="Benessere Zen">Benessere <em>Zen</em></a>
+      <div class="header-actions">
+        <button type="button" class="icon-btn" aria-label="Cerca">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        </button>
+        <button type="button" class="icon-btn" id="openCartBtn" aria-label="Apri carrello">
+          <svg viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-badge" id="headerBadge">0</span>
+        </button>
+        <button type="button" class="icon-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <nav class="crumbs" aria-label="Percorso">
+        <a href="#top">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Roll-on Hop Hare</span>
+      </nav>
+
+      <!-- Interactive Gallery -->
+      <section aria-label="Galleria prodotto">
+        <div class="gallery-stage" id="galleryStage">
+          <img id="mainPhoto" src="img/luna-1.jpg" alt="Roll-on Hop Hare La Luna con ametista, foto 1 di 4" />
+          <span class="gallery-counter" id="galleryCounter">1 / 4</span>
+        </div>
+        <div class="gallery-thumbs" role="tablist" aria-label="Miniature prodotto">
+          <button type="button" class="thumb-btn is-active" data-idx="0" aria-label="Foto 1" aria-selected="true">
+            <img src="img/luna-1.jpg" alt="" />
+          </button>
+          <button type="button" class="thumb-btn" data-idx="1" aria-label="Foto 2" aria-selected="false">
+            <img src="img/luna-2.jpg" alt="" />
+          </button>
+          <button type="button" class="thumb-btn" data-idx="2" aria-label="Foto 3" aria-selected="false">
+            <img src="img/luna-3.jpg" alt="" />
+          </button>
+          <button type="button" class="thumb-btn" data-idx="3" aria-label="Foto 4" aria-selected="false">
+            <img src="img/luna-4.jpg" alt="" />
+          </button>
+        </div>
+      </section>
+
+      <!-- Product Info & Buy Box -->
+      <section class="pdp-head" aria-label="Dettagli e acquisto">
+        <h1 class="pdp-title">Roll-on Hop Hare</h1>
+        <p class="pdp-subtitle">“La Luna”</p>
+
+        <div class="pdp-price-row">
+          <span class="pdp-price">19,90 €</span>
+          <span class="pdp-tax">IVA inclusa</span>
+        </div>
+
+        <!-- 3 Scannable Facts ABOVE CTA -->
+        <ul class="pdp-facts">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 3c-3 4-6 6.5-6 10a6 6 0 0 0 12 0c0-3.5-3-6-6-10Z"/></svg>
+            <span>Profumo naturale di lavanda e rosmarino</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 19 8 16 21 8 21 5 8 12 2"/></svg>
+            <span>Con sfere di ametista, flacone roll-on 10 ml</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+            <span>Pensato per il rituale della sera su polsi e tempie</span>
+          </li>
+        </ul>
+
+        <!-- Quantity + Single Primary Gold CTA -->
+        <div class="buy-row">
+          <div class="qty-control" aria-label="Quantità">
+            <button type="button" class="qty-btn" id="qtyMinus" aria-label="Diminuisci quantità">−</button>
+            <span class="qty-val" id="qtyVal">1</span>
+            <button type="button" class="qty-btn" id="qtyPlus" aria-label="Aumenta quantità">+</button>
+          </div>
+          <button type="button" class="cta-primary" id="addToCartBtn">
+            <svg viewBox="0 0 24 24"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+            <span id="ctaLabel">Aggiungi — 19,90 €</span>
+          </button>
+        </div>
+
+        <p class="stock-line">
+          <span class="stock-dot" aria-hidden="true"></span>
+          <span>Ultimi 3 pezzi disponibili</span>
+        </p>
+
+        <!-- Free Shipping Bar (45 €) directly under CTA -->
+        <div class="ship-meter" id="pdpShipMeter" aria-live="polite">
+          <div class="ship-meter__row">
+            <svg id="pdpShipIcon" viewBox="0 0 24 24"><rect x="1" y="5" width="15" height="11" rx="1"/><path d="M16 8h4l3 4v4h-7V8Z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>
+            <span id="pdpShipText">Ti mancano <strong>25,10 €</strong> per la spedizione gratuita</span>
+          </div>
+          <div class="ship-meter__track">
+            <div class="ship-meter__fill" id="pdpShipFill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Progressive Disclosure Accordions (closed by default) -->
+      <section class="pdp-accordions" aria-label="Informazioni sul prodotto">
+        <details class="acc-item">
+          <summary>
+            <span class="acc-head">
+              <span class="acc-title">Cos’è</span>
+              <span class="acc-preview">Miscela naturale di oli essenziali con ametista, ispirata alla Luna</span>
+            </span>
+            <svg class="acc-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="acc-body">
+            <p>Il Roll-On “La Luna” è una miscela naturale di oli essenziali pensata per accompagnare i momenti di pausa, riflessione e riposo serale.</p>
+            <p>La fragranza unisce la calma della lavanda e la nota balsamica del rosmarino in un flacone pratico da 10 ml da tenere sul comodino o in borsa.</p>
+            <p>Nella tradizione, l’ametista accompagna il rituale della sera, la chiarezza mentale e l’ascolto dell’intuizione.</p>
+          </div>
+        </details>
+
+        <details class="acc-item">
+          <summary>
+            <span class="acc-head">
+              <span class="acc-title">Dettagli</span>
+              <span class="acc-preview">10 ml, dimensioni 2 × 8,5 cm, lavanda e rosmarino</span>
+            </span>
+            <svg class="acc-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="acc-body">
+            <ul class="spec-list">
+              <li><span class="spec-k">Capacità</span><span class="spec-v">10 ml</span></li>
+              <li><span class="spec-k">Dimensioni</span><span class="spec-v">2 × 8,5 cm</span></li>
+              <li><span class="spec-k">Peso</span><span class="spec-v">0,05 kg</span></li>
+              <li><span class="spec-k">Profumazione</span><span class="spec-v">Lavanda e rosmarino</span></li>
+              <li><span class="spec-k">Ingredienti</span><span class="spec-v">Caprylic/capric triglyceride, Lavandula Angustifolia Oil, Rosmarinus Officinalis Leaf Oil, Juniperus Virginiana Wood Oil, Anthemis Nobilis Flower Oil</span></li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="acc-item">
+          <summary>
+            <span class="acc-head">
+              <span class="acc-title">Sicurezza e avvertenze</span>
+            </span>
+            <svg class="acc-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="acc-body">
+            <p>Solo per uso esterno. Non ingerire ed evitare il contatto con occhi e mucose. Testare su una piccola porzione di pelle prima dell’uso.</p>
+          </div>
+        </details>
+
+        <details class="acc-item">
+          <summary>
+            <span class="acc-head">
+              <span class="acc-title">Cura e uso</span>
+            </span>
+            <svg class="acc-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="acc-body">
+            <p>Passare delicatamente la sfera roll-on su polsi, tempie o nuca prima di dormire o nei momenti di quiete. Richiudere bene dopo l’uso e conservare lontano da fonti di calore e luce diretta.</p>
+          </div>
+        </details>
+
+        <details class="acc-item">
+          <summary>
+            <span class="acc-head">
+              <span class="acc-title">Spedizione e reso</span>
+            </span>
+            <svg class="acc-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="acc-body">
+            <p>Spedizione con corriere espresso BRT in 1–3 giorni lavorativi. Gratuita per ordini a partire da 45 €.</p>
+            <p>Hai 14 giorni dalla consegna per richiedere il reso in modo semplice.</p>
+          </div>
+        </details>
+      </section>
+
+      <!-- Calm Ritual Pair with 100% REAL complementary product from benesserezen.shop -->
+      <section class="ritual-pair" aria-label="Abbinamento consigliato">
+        <h2 class="ritual-pair__title">Completa il rituale della sera</h2>
+        <div class="ritual-pair__row">
+          <img class="ritual-pair__img" src="img/sandalo.jpg" alt="Profumo ayurvedico roll-on legno di sandalo, 10 ml" />
+          <div class="ritual-pair__info">
+            <p class="ritual-pair__name">Profumo ayurvedico roll-on, legno di sandalo (10 ml)</p>
+            <p class="ritual-pair__price">16,50 €</p>
+          </div>
+          <button type="button" class="btn-plus" id="addPairBtn" aria-label="Aggiungi Profumo ayurvedico legno di sandalo al carrello">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+        </div>
+      </section>
+
+      <p class="tradition-note">I significati appartengono alla tradizione e non sostituiscono il parere di un medico.</p>
+    </main>
+  </div>
+
+  <!-- Interactive Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrello" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 class="drawer-title">Il tuo <em>carrello</em></h2>
+      <button type="button" class="drawer-close" id="closeCartBtn" aria-label="Chiudi carrello">
+        <svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.7" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-body">
+      <div class="drawer-ship ship-meter" id="drawerShipMeter" style="margin:0 0 20px;border:none;">
+        <div class="ship-meter__row">
+          <svg id="drawerShipIcon" viewBox="0 0 24 24"><rect x="1" y="5" width="15" height="11" rx="1"/><path d="M16 8h4l3 4v4h-7V8Z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></svg>
+          <span id="drawerShipText">Ti mancano <strong>45,00 €</strong> per la spedizione gratuita</span>
+        </div>
+        <div class="ship-meter__track">
+          <div class="ship-meter__fill" id="drawerShipFill"></div>
+        </div>
+      </div>
+
+      <div class="cart-list" id="cartList"></div>
+
+      <div class="drawer-upsell" id="drawerUpsell">
+        <h3 class="drawer-upsell__head">Abbinalo con</h3>
+        <div class="ritual-pair__row">
+          <img class="ritual-pair__img" src="img/sandalo.jpg" alt="Profumo ayurvedico roll-on legno di sandalo" />
+          <div class="ritual-pair__info">
+            <p class="ritual-pair__name">Profumo ayurvedico roll-on, legno di sandalo (10 ml)</p>
+            <p class="ritual-pair__price">16,50 €</p>
+          </div>
+          <button type="button" class="btn-plus" id="drawerAddPairBtn" aria-label="Aggiungi Profumo ayurvedico legno di sandalo">
+            <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-foot">
+      <div class="drawer-total">
+        <span>Totale</span>
+        <strong id="drawerTotalVal">0,00 €</strong>
+      </div>
+      <button type="button" class="drawer-checkout" id="checkoutPreviewBtn">
+        <span>Vai al pagamento</span>
+        <svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+      </button>
+      <p class="drawer-note" id="checkoutNote">Anteprima interattiva — nessun ordine reale</p>
+    </div>
+  </aside>
+
+  <script>
+    const FREE_SHIP = 45.0;
+    const PRODUCTS = {
+      luna: {
+        id: 'luna',
+        name: 'Roll-on Hop Hare “La Luna”',
+        price: 19.90,
+        img: 'img/luna-1.jpg'
+      },
+      sandalo: {
+        id: 'sandalo',
+        name: 'Profumo ayurvedico roll-on, legno di sandalo (10 ml)',
+        price: 16.50,
+        img: 'img/sandalo.jpg'
+      }
+    };
+
+    const GALLERY = [
+      { src: 'img/luna-1.jpg', alt: 'Roll-on Hop Hare La Luna con ametista, foto 1 di 4' },
+      { src: 'img/luna-2.jpg', alt: 'Roll-on Hop Hare La Luna dettaglio confezione, foto 2 di 4' },
+      { src: 'img/luna-3.jpg', alt: 'Roll-on Hop Hare La Luna flacone con sfere di ametista, foto 3 di 4' },
+      { src: 'img/luna-4.jpg', alt: 'Roll-on Hop Hare La Luna vista frontale, foto 4 di 4' }
+    ];
+
+    let galleryIdx = 0;
+    let pdpQty = 1;
+    const cart = {};
+
+    const fmtEur = n => n.toFixed(2).replace('.', ',') + ' €';
+
+    // Gallery navigation (tap + swipe)
+    const mainPhoto = document.getElementById('mainPhoto');
+    const galleryCounter = document.getElementById('galleryCounter');
+    const thumbBtns = Array.from(document.querySelectorAll('.thumb-btn'));
+
+    function setGallery(idx) {
+      galleryIdx = (idx + GALLERY.length) % GALLERY.length;
+      mainPhoto.src = GALLERY[galleryIdx].src;
+      mainPhoto.alt = GALLERY[galleryIdx].alt;
+      galleryCounter.textContent = (galleryIdx + 1) + ' / ' + GALLERY.length;
+      thumbBtns.forEach((b, i) => {
+        b.classList.toggle('is-active', i === galleryIdx);
+        b.setAttribute('aria-selected', i === galleryIdx ? 'true' : 'false');
+      });
+    }
+
+    thumbBtns.forEach(b => b.addEventListener('click', () => setGallery(Number(b.dataset.idx))));
+
+    let touchStartX = 0;
+    const stage = document.getElementById('galleryStage');
+    stage.addEventListener('touchstart', e => { touchStartX = e.changedTouches[0].clientX; }, { passive: true });
+    stage.addEventListener('touchend', e => {
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 40) setGallery(galleryIdx + (dx < 0 ? 1 : -1));
+    }, { passive: true });
+
+    // Free shipping meter helper (uses scaleX, never width)
+    const ICON_TRUCK = '<rect x="1" y="5" width="15" height="11" rx="1"/><path d="M16 8h4l3 4v4h-7V8Z"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/>';
+    const ICON_CHECK = '<circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/>';
+
+    function updateShipMeter(meterEl, iconEl, textEl, fillEl, amount) {
+      const ratio = Math.min(1, Math.max(0, amount / FREE_SHIP));
+      fillEl.style.transform = 'scaleX(' + ratio.toFixed(4) + ')';
+      if (amount >= FREE_SHIP) {
+        meterEl.classList.add('is-unlocked');
+        iconEl.innerHTML = ICON_CHECK;
+        textEl.innerHTML = 'Hai sbloccato la <strong>spedizione gratuita</strong>';
+      } else {
+        meterEl.classList.remove('is-unlocked');
+        iconEl.innerHTML = ICON_TRUCK;
+        const missing = Math.max(0, FREE_SHIP - amount);
+        textEl.innerHTML = 'Ti mancano <strong>' + fmtEur(missing) + '</strong> per la spedizione gratuita';
+      }
+    }
+
+    function getCartSubtotal() {
+      return Object.values(cart).reduce((sum, item) => sum + item.price * item.qty, 0);
+    }
+
+    function getCartCount() {
+      return Object.values(cart).reduce((sum, item) => sum + item.qty, 0);
+    }
+
+    function updatePdpControls() {
+      document.getElementById('qtyVal').textContent = String(pdpQty);
+      document.getElementById('ctaLabel').textContent = 'Aggiungi — ' + fmtEur(PRODUCTS.luna.price * pdpQty);
+      const previewAmount = getCartSubtotal() + PRODUCTS.luna.price * pdpQty;
+      updateShipMeter(
+        document.getElementById('pdpShipMeter'),
+        document.getElementById('pdpShipIcon'),
+        document.getElementById('pdpShipText'),
+        document.getElementById('pdpShipFill'),
+        previewAmount
+      );
+    }
+
+    document.getElementById('qtyMinus').addEventListener('click', () => {
+      if (pdpQty > 1) { pdpQty--; updatePdpControls(); }
+    });
+    document.getElementById('qtyPlus').addEventListener('click', () => {
+      if (pdpQty < 10) { pdpQty++; updatePdpControls(); }
+    });
+
+    // Cart Drawer logic
+    const backdrop = document.getElementById('drawerBackdrop');
+    const drawer = document.getElementById('cartDrawer');
+
+    function openCart() {
+      renderCart();
+      backdrop.classList.add('is-open');
+      drawer.classList.add('is-open');
+      drawer.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeCart() {
+      backdrop.classList.remove('is-open');
+      drawer.classList.remove('is-open');
+      drawer.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    }
+
+    function addItem(productId, qty) {
+      const prod = PRODUCTS[productId];
+      if (!prod) return;
+      if (!cart[productId]) cart[productId] = { ...prod, qty: 0 };
+      cart[productId].qty += qty;
+      updateHeaderBadge();
+      updatePdpControls();
+      openCart();
+    }
+
+    function updateHeaderBadge() {
+      const count = getCartCount();
+      const badge = document.getElementById('headerBadge');
+      badge.textContent = String(count);
+      badge.classList.toggle('is-visible', count > 0);
+    }
+
+    function renderCart() {
+      const list = document.getElementById('cartList');
+      const items = Object.values(cart);
+      const subtotal = getCartSubtotal();
+
+      updateShipMeter(
+        document.getElementById('drawerShipMeter'),
+        document.getElementById('drawerShipIcon'),
+        document.getElementById('drawerShipText'),
+        document.getElementById('drawerShipFill'),
+        subtotal
+      );
+
+      document.getElementById('drawerTotalVal').textContent = fmtEur(subtotal);
+      document.getElementById('drawerUpsell').style.display = cart.sandalo ? 'none' : 'block';
+
+      if (!items.length) {
+        list.innerHTML = '<p class="cart-empty">Il carrello è vuoto.</p>';
+        return;
+      }
+
+      list.innerHTML = items.map(it => `
+        <div class="cart-item" data-id="${it.id}">
+          <img class="cart-item__img" src="${it.img}" alt="${it.name}" />
+          <div class="cart-item__info">
+            <p class="cart-item__name">${it.name}</p>
+            <p class="cart-item__price">${fmtEur(it.price * it.qty)}</p>
+            <div class="cart-item__controls">
+              <div class="cart-qty">
+                <button type="button" data-act="dec" data-id="${it.id}" aria-label="Diminuisci">−</button>
+                <span>${it.qty}</span>
+                <button type="button" data-act="inc" data-id="${it.id}" aria-label="Aumenta">+</button>
+              </div>
+              <button type="button" class="cart-remove" data-act="rem" data-id="${it.id}">Rimuovi</button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      list.querySelectorAll('button[data-act]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.id;
+          const act = btn.dataset.act;
+          if (!cart[id]) return;
+          if (act === 'inc') cart[id].qty++;
+          else if (act === 'dec') {
+            cart[id].qty--;
+            if (cart[id].qty <= 0) delete cart[id];
+          } else if (act === 'rem') {
+            delete cart[id];
+          }
+          updateHeaderBadge();
+          updatePdpControls();
+          renderCart();
+        });
+      });
+    }
+
+    document.getElementById('addToCartBtn').addEventListener('click', () => addItem('luna', pdpQty));
+    document.getElementById('addPairBtn').addEventListener('click', () => addItem('sandalo', 1));
+    document.getElementById('drawerAddPairBtn').addEventListener('click', () => addItem('sandalo', 1));
+    document.getElementById('openCartBtn').addEventListener('click', openCart);
+    document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+    backdrop.addEventListener('click', closeCart);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeCart(); });
+
+    document.getElementById('checkoutPreviewBtn').addEventListener('click', () => {
+      const note = document.getElementById('checkoutNote');
+      note.textContent = 'Anteprima confermata: il checkout resta quello nativo di Shopify.';
+      note.style.color = 'var(--bz-gold)';
+    });
+
+    updatePdpControls();
+  </script>
+</body>
+</html>
